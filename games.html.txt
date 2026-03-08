@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Gaming World - Games</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<header>🎮 Popular Games</header>
+
+<nav>
+<a href="/">Home</a>
+<a href="/games">Games</a>
+<a href="/advantages">Advantages</a>
+<a href="/articles">Articles</a>
+</nav>
+
+<div class="container">
+
+<div class="card">
+<h2>Minecraft</h2>
+<p>Sandbox créatif / Creative sandbox game</p>
+<img src="https://images.unsplash.com/photo-1612287230202-1ff1d85d1bdf">
+</div>
+
+<div class="card">
+<h2>Fortnite</h2>
+<p>Battle Royale mondial / Worldwide Battle Royale game</p>
+<img src="https://images.unsplash.com/photo-1614680376593-902f74cf0d41">
+</div>
+
+<div class="card">
+<h2>FIFA</h2>
+<p>Jeux de football / Soccer game</p>
+<img src="https://images.unsplash.com/photo-1586511925556-7e1f43b2f8d7">
+</div>
+
+</div>
+</body>
+</html>

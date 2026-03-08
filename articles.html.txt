@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Gaming World - Articles</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<header>🎮 Gaming Articles</header>
+
+<nav>
+<a href="/">Home</a>
+<a href="/games">Games</a>
+<a href="/advantages">Advantages</a>
+<a href="/articles">Articles</a>
+</nav>
+
+<div class="container">
+
+<div class="card">
+<h2>L’essor de l’eSports / The Rise of eSports</h2>
+<p>Le gaming compétitif devient une industrie mondiale / Competitive gaming is becoming a global industry</p>
+</div>
+
+<div class="card">
+<h2>Futur du Gaming / Future of Gaming</h2>
+<p>La réalité virtuelle et l’IA vont transformer le gaming / VR and AI will transform gaming</p>
+</div>
+
+</div>
+</body>
+</html>

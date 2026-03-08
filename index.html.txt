@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Gaming World - Accueil</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<header>🎮 Gaming World</header>
+
+<nav>
+<a href="/">Home</a>
+<a href="/games">Games</a>
+<a href="/advantages">Advantages</a>
+<a href="/articles">Articles</a>
+</nav>
+
+<div class="container">
+
+<div class="card">
+<h2>Bienvenue / Welcome</h2>
+<p>Ce site parle des jeux vidéo, de leurs avantages et des dernières nouveautés.</p>
+<p>This site talks about video games, their advantages, and latest news.</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1598550476439-6847785fcea6">
+<p>Le gaming est l’un des passe-temps les plus populaires au monde.</p>
+<p>Gaming is one of the most popular hobbies in the world.</p>
+</div>
+
+</div>
+</body>
+</html>
